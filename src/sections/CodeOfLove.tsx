@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion';
-import { Terminal, Code, Circle, Square, Triangle } from 'lucide-react';
+import { Terminal, Code } from 'lucide-react';
 import { content } from '../data/content';
 
 export default function CodeOfLove() {

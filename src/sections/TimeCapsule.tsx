@@ -1,6 +1,6 @@
 import { useState, useEffect } from "react";
 import { motion } from "framer-motion";
-import { Clock, Hourglass } from "lucide-react";
+import { Hourglass } from "lucide-react";
 import {
   differenceInDays,
   differenceInYears,
@@ -153,32 +153,3 @@ export default function TimeCapsule() {
   );
 }
 
-function NumberBox({
-  label,
-  value,
-  isHighlight = false,
-}: {
-  label: string;
-  value: number;
-  isHighlight?: boolean;
-}) {
-  return (
-    <div
-      className={`rounded-2xl flex flex-col items-center justify-center p-6 border shadow-sm transition-all duration-300 hover:-translate-y-1 ${isHighlight ? "bg-rose-500 border-rose-600 text-white shadow-rose-200" : "bg-white border-rose-100 text-slate-800"}`}
-    >
-      <motion.span
-        key={value}
-        initial={{ opacity: 0, y: 10 }}
-        animate={{ opacity: 1, y: 0 }}
-        className={`text-4xl md:text-5xl font-bold mb-1 ${isHighlight ? "text-white" : "text-rose-500"}`}
-      >
-        {value}
-      </motion.span>
-      <span
-        className={`text-xs md:text-sm font-medium uppercase tracking-wider ${isHighlight ? "text-rose-100" : "text-slate-500"}`}
-      >
-        {label}
-      </span>
-    </div>
-  );
-}
